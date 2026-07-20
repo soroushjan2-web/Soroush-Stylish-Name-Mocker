@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stylish Keyboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<div class="app">
+
+
+<h1>⌨ Stylish Keyboard</h1>
+
+
+<textarea id="textBox" placeholder="اینجا تایپ کنید..."></textarea>
+
+
+<div class="menu">
+
+<button onclick="changeFont('ios')">
+فونت آیفون 🍎
+</button>
+
+
+<button onclick="changeFont('persian')">
+فونت فارسی
+</button>
+
+
+<button onclick="changeFont('arabic')">
+فونت عربی
+</button>
+
+
+<button onclick="changeFont('english')">
+English Font
+</button>
+
+
+</div>
+
+
+
+<div class="keyboard">
+
+
+<div>
+<button onclick="writeText('ق')">ق</button>
+<button onclick="writeText('و')">و</button>
+<button onclick="writeText('ل')">ل</button>
+<button onclick="writeText('م')">م</button>
+<button onclick="writeText('ک')">ک</button>
+</div>
+
+
+<div>
+
+<button onclick="writeText('ا')">ا</button>
+<button onclick="writeText('ب')">ب</button>
+<button onclick="writeText('پ')">پ</button>
+<button onclick="writeText('ت')">ت</button>
+<button onclick="writeText('ث')">ث</button>
+
+</div>
+
+
+<div>
+
+<button onclick="writeText('A')">A</button>
+<button onclick="writeText('B')">B</button>
+<button onclick="writeText('C')">C</button>
+<button onclick="writeText('D')">D</button>
+
+</div>
+
+
+<button class="space" onclick="writeText(' ')">
+Space
+</button>
+
+
+<button class="delete" onclick="deleteText()">
+⌫ حذف
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
